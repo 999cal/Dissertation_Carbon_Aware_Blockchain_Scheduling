@@ -1,0 +1,24 @@
+{
+  "name": "carbon-aware-blockchain-scheduler",
+  "version": "1.0.0",
+  "description": "Carbon-aware blockchain transaction scheduler for dissertation",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "fetch:carbon": "node scripts/fetchCarbonData.js",
+    "generate:workload": "node scripts/generateWorkload.js",
+    "run:baseline": "npx hardhat run scripts/runBaseline.js --network localhost",
+    "run:carbon": "npx hardhat run scripts/runCarbonAware.js --network localhost",
+    "compare": "node scripts/compare.js",
+    "run:all": "npm run run:baseline && npm run run:carbon && npm run compare"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.28.6"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ethers": "^6.9.0"
+  }
+}

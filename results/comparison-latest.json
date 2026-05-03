@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-03T12:44:35.238Z",
+  "baselineRun": "2026-05-03T12:43:50.158Z",
+  "carbonAwareRun": "2026-05-03T12:44:33.900Z",
+  "metrics": {
+    "emissions": {
+      "baseline_total": 2.6033025599999986,
+      "carbonAware_total": 2.498682809999998,
+      "absolute_saving": 0.10461975000000079,
+      "relative_saving_pct": 4.02
+    },
+    "delayableEmissions": {
+      "baseline_total": 1.198603819999999,
+      "carbonAware_total": 1.0939840699999992,
+      "relative_saving_pct": 8.73
+    },
+    "carbonIntensity": {
+      "baseline_mean": 119.122,
+      "carbonAware_mean": 114.336
+    },
+    "waitTimes": {
+      "standard_mean_hours": 8.550120930232561,
+      "background_mean_hours": 12.691197916666665
+    },
+    "releaseReasons": {
+      "priority_instant": 270,
+      "carbon_threshold_met": 196,
+      "max_delay_reached": 34
+    }
+  }
+}

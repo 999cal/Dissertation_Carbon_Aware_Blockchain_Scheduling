@@ -1,0 +1,4552 @@
+{
+  "generatedAt": "2026-03-17T16:10:01.114Z",
+  "txCount": 500,
+  "seed": 42,
+  "traceDurationMs": 2592000000,
+  "priorityTiers": {
+    "critical": {
+      "delayable": false,
+      "deadlineFraction": 0,
+      "color": "🔴"
+    },
+    "urgent": {
+      "delayable": false,
+      "deadlineFraction": 0,
+      "color": "🟠"
+    },
+    "standard": {
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "color": "🟡"
+    },
+    "background": {
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "color": "🟢"
+    }
+  },
+  "workloadMix": [
+    {
+      "type": "heavy",
+      "priority": "critical",
+      "weight": 0.2
+    },
+    {
+      "type": "medium",
+      "priority": "urgent",
+      "weight": 0.3
+    },
+    {
+      "type": "simple",
+      "priority": "standard",
+      "weight": 0.25
+    },
+    {
+      "type": "simple",
+      "priority": "background",
+      "weight": 0.25
+    }
+  ],
+  "transactions": [
+    {
+      "logicalTxId": 1,
+      "arrivalFraction": 0.0003287070433876543,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 738
+    },
+    {
+      "logicalTxId": 322,
+      "arrivalFraction": 0.001869100147736352,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 149
+    },
+    {
+      "logicalTxId": 483,
+      "arrivalFraction": 0.0021575344746536896,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 83
+    },
+    {
+      "logicalTxId": 122,
+      "arrivalFraction": 0.005113210533851022,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 554
+    },
+    {
+      "logicalTxId": 291,
+      "arrivalFraction": 0.005909403791566755,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 116
+    },
+    {
+      "logicalTxId": 36,
+      "arrivalFraction": 0.009502054666636563,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 394
+    },
+    {
+      "logicalTxId": 143,
+      "arrivalFraction": 0.009580213119816234,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 37
+    },
+    {
+      "logicalTxId": 432,
+      "arrivalFraction": 0.011564667813074466,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 133
+    },
+    {
+      "logicalTxId": 81,
+      "arrivalFraction": 0.02317299137187469,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 146
+    },
+    {
+      "logicalTxId": 203,
+      "arrivalFraction": 0.024291167058321805,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 139
+    },
+    {
+      "logicalTxId": 500,
+      "arrivalFraction": 0.025985159004093296,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 394
+    },
+    {
+      "logicalTxId": 339,
+      "arrivalFraction": 0.028610428356202717,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 11
+    },
+    {
+      "logicalTxId": 320,
+      "arrivalFraction": 0.02894205137057421,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 148,
+      "arrivalFraction": 0.03626655231813579,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 528
+    },
+    {
+      "logicalTxId": 295,
+      "arrivalFraction": 0.037856194691598594,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 176,
+      "arrivalFraction": 0.04156869933155244,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 822
+    },
+    {
+      "logicalTxId": 305,
+      "arrivalFraction": 0.04210711693587445,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 472
+    },
+    {
+      "logicalTxId": 267,
+      "arrivalFraction": 0.042560775338263045,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 161
+    },
+    {
+      "logicalTxId": 319,
+      "arrivalFraction": 0.043024943250254674,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 445,
+      "arrivalFraction": 0.043345379217849464,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 915
+    },
+    {
+      "logicalTxId": 208,
+      "arrivalFraction": 0.04400962688402238,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 444
+    },
+    {
+      "logicalTxId": 493,
+      "arrivalFraction": 0.046712952709489455,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 25
+    },
+    {
+      "logicalTxId": 234,
+      "arrivalFraction": 0.0469239587401263,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 64
+    },
+    {
+      "logicalTxId": 16,
+      "arrivalFraction": 0.05280708340258066,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 166
+    },
+    {
+      "logicalTxId": 95,
+      "arrivalFraction": 0.0566011719001468,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 87
+    },
+    {
+      "logicalTxId": 462,
+      "arrivalFraction": 0.057468995971110645,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 80
+    },
+    {
+      "logicalTxId": 274,
+      "arrivalFraction": 0.060500075165648086,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 922
+    },
+    {
+      "logicalTxId": 282,
+      "arrivalFraction": 0.060912755840376726,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 997
+    },
+    {
+      "logicalTxId": 382,
+      "arrivalFraction": 0.06134539522355925,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 35,
+      "arrivalFraction": 0.06291960232231729,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 118
+    },
+    {
+      "logicalTxId": 134,
+      "arrivalFraction": 0.0646874700344051,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 99
+    },
+    {
+      "logicalTxId": 18,
+      "arrivalFraction": 0.06473412976109807,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 551
+    },
+    {
+      "logicalTxId": 252,
+      "arrivalFraction": 0.06816891726867196,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 12
+    },
+    {
+      "logicalTxId": 152,
+      "arrivalFraction": 0.06919681333861949,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 208
+    },
+    {
+      "logicalTxId": 146,
+      "arrivalFraction": 0.06961147633345004,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 240
+    },
+    {
+      "logicalTxId": 451,
+      "arrivalFraction": 0.06999622431583351,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 52
+    },
+    {
+      "logicalTxId": 258,
+      "arrivalFraction": 0.07368251362227138,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 126
+    },
+    {
+      "logicalTxId": 370,
+      "arrivalFraction": 0.07371612365703668,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 512
+    },
+    {
+      "logicalTxId": 192,
+      "arrivalFraction": 0.07850313706184098,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 96
+    },
+    {
+      "logicalTxId": 354,
+      "arrivalFraction": 0.08280822968371979,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 426
+    },
+    {
+      "logicalTxId": 172,
+      "arrivalFraction": 0.08391676338754293,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 163
+    },
+    {
+      "logicalTxId": 302,
+      "arrivalFraction": 0.08569310753205149,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 285,
+      "arrivalFraction": 0.08694946541166815,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 286,
+      "arrivalFraction": 0.08746013425985363,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 329
+    },
+    {
+      "logicalTxId": 89,
+      "arrivalFraction": 0.0882038442308119,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 198
+    },
+    {
+      "logicalTxId": 19,
+      "arrivalFraction": 0.08912913043902175,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 439
+    },
+    {
+      "logicalTxId": 377,
+      "arrivalFraction": 0.09067029467846294,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 194
+    },
+    {
+      "logicalTxId": 306,
+      "arrivalFraction": 0.09360516359434012,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 275,
+      "arrivalFraction": 0.09393549253599298,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 766
+    },
+    {
+      "logicalTxId": 24,
+      "arrivalFraction": 0.09746115850048248,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 30
+    },
+    {
+      "logicalTxId": 270,
+      "arrivalFraction": 0.09960600603335165,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 58
+    },
+    {
+      "logicalTxId": 314,
+      "arrivalFraction": 0.10171374222423299,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 782
+    },
+    {
+      "logicalTxId": 7,
+      "arrivalFraction": 0.10345733128810053,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 539
+    },
+    {
+      "logicalTxId": 226,
+      "arrivalFraction": 0.10626687119367241,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 21
+    },
+    {
+      "logicalTxId": 447,
+      "arrivalFraction": 0.10681567956396908,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 170
+    },
+    {
+      "logicalTxId": 407,
+      "arrivalFraction": 0.11142784134617806,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 353
+    },
+    {
+      "logicalTxId": 281,
+      "arrivalFraction": 0.11306161164591239,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 52
+    },
+    {
+      "logicalTxId": 263,
+      "arrivalFraction": 0.11559550195522188,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 321
+    },
+    {
+      "logicalTxId": 369,
+      "arrivalFraction": 0.11579332138951245,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 53
+    },
+    {
+      "logicalTxId": 353,
+      "arrivalFraction": 0.11651825403470384,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 191
+    },
+    {
+      "logicalTxId": 243,
+      "arrivalFraction": 0.11658521286825203,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 404,
+      "arrivalFraction": 0.1168186074279422,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 100
+    },
+    {
+      "logicalTxId": 498,
+      "arrivalFraction": 0.11836696427163386,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 174
+    },
+    {
+      "logicalTxId": 495,
+      "arrivalFraction": 0.12113584030525372,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 771
+    },
+    {
+      "logicalTxId": 341,
+      "arrivalFraction": 0.12252961902183446,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 164
+    },
+    {
+      "logicalTxId": 232,
+      "arrivalFraction": 0.12313182244368999,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 98
+    },
+    {
+      "logicalTxId": 141,
+      "arrivalFraction": 0.1253089649838479,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 36
+    },
+    {
+      "logicalTxId": 48,
+      "arrivalFraction": 0.12717071047720566,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 83
+    },
+    {
+      "logicalTxId": 62,
+      "arrivalFraction": 0.1303248127273515,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 56
+    },
+    {
+      "logicalTxId": 352,
+      "arrivalFraction": 0.1312128474295259,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 180
+    },
+    {
+      "logicalTxId": 423,
+      "arrivalFraction": 0.13261529675928438,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 96
+    },
+    {
+      "logicalTxId": 371,
+      "arrivalFraction": 0.1332726349432698,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 856
+    },
+    {
+      "logicalTxId": 194,
+      "arrivalFraction": 0.13560879382827207,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 290,
+      "arrivalFraction": 0.14345292015322755,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 56
+    },
+    {
+      "logicalTxId": 422,
+      "arrivalFraction": 0.14489569155955287,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 150
+    },
+    {
+      "logicalTxId": 249,
+      "arrivalFraction": 0.15134594650133135,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 44
+    },
+    {
+      "logicalTxId": 190,
+      "arrivalFraction": 0.15244186637219215,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 42
+    },
+    {
+      "logicalTxId": 429,
+      "arrivalFraction": 0.15395635613608766,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 154
+    },
+    {
+      "logicalTxId": 64,
+      "arrivalFraction": 0.15611310829977795,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 257
+    },
+    {
+      "logicalTxId": 326,
+      "arrivalFraction": 0.15743779591977392,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 77
+    },
+    {
+      "logicalTxId": 474,
+      "arrivalFraction": 0.16037394261022467,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 122
+    },
+    {
+      "logicalTxId": 362,
+      "arrivalFraction": 0.1606322155898737,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 214
+    },
+    {
+      "logicalTxId": 430,
+      "arrivalFraction": 0.1623117189503384,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 343
+    },
+    {
+      "logicalTxId": 159,
+      "arrivalFraction": 0.17309098241207282,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 57
+    },
+    {
+      "logicalTxId": 441,
+      "arrivalFraction": 0.17621097590421417,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 409
+    },
+    {
+      "logicalTxId": 324,
+      "arrivalFraction": 0.17651242732676903,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 970
+    },
+    {
+      "logicalTxId": 240,
+      "arrivalFraction": 0.17683590592521792,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 73
+    },
+    {
+      "logicalTxId": 23,
+      "arrivalFraction": 0.17806930297805862,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 808
+    },
+    {
+      "logicalTxId": 255,
+      "arrivalFraction": 0.17934160463450627,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 63
+    },
+    {
+      "logicalTxId": 288,
+      "arrivalFraction": 0.17942554334125066,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 148
+    },
+    {
+      "logicalTxId": 223,
+      "arrivalFraction": 0.18162233632208996,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 787
+    },
+    {
+      "logicalTxId": 374,
+      "arrivalFraction": 0.1840451026186767,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 406,
+      "arrivalFraction": 0.1853420293753427,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 20
+    },
+    {
+      "logicalTxId": 197,
+      "arrivalFraction": 0.1885197862875832,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 152
+    },
+    {
+      "logicalTxId": 129,
+      "arrivalFraction": 0.18951500317967962,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 86
+    },
+    {
+      "logicalTxId": 161,
+      "arrivalFraction": 0.1927697110853807,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 252
+    },
+    {
+      "logicalTxId": 58,
+      "arrivalFraction": 0.1972315872062292,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 815
+    },
+    {
+      "logicalTxId": 471,
+      "arrivalFraction": 0.19743291632964546,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 96
+    },
+    {
+      "logicalTxId": 123,
+      "arrivalFraction": 0.19775948319375466,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 369
+    },
+    {
+      "logicalTxId": 178,
+      "arrivalFraction": 0.1979321606437975,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 474
+    },
+    {
+      "logicalTxId": 452,
+      "arrivalFraction": 0.19852742105585283,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 804
+    },
+    {
+      "logicalTxId": 180,
+      "arrivalFraction": 0.20164849069123017,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 78
+    },
+    {
+      "logicalTxId": 251,
+      "arrivalFraction": 0.20225556632713934,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 135
+    },
+    {
+      "logicalTxId": 312,
+      "arrivalFraction": 0.20451989276755592,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 161
+    },
+    {
+      "logicalTxId": 265,
+      "arrivalFraction": 0.20549185360361993,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 623
+    },
+    {
+      "logicalTxId": 359,
+      "arrivalFraction": 0.20605608700407305,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 67
+    },
+    {
+      "logicalTxId": 186,
+      "arrivalFraction": 0.20751229786082384,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 122
+    },
+    {
+      "logicalTxId": 412,
+      "arrivalFraction": 0.20821459284817295,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 59
+    },
+    {
+      "logicalTxId": 338,
+      "arrivalFraction": 0.20922504431495914,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 139
+    },
+    {
+      "logicalTxId": 343,
+      "arrivalFraction": 0.21006237315951137,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 275
+    },
+    {
+      "logicalTxId": 409,
+      "arrivalFraction": 0.2101616125648484,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 96
+    },
+    {
+      "logicalTxId": 273,
+      "arrivalFraction": 0.2112925930053858,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 356,
+      "arrivalFraction": 0.21247760319381728,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 98
+    },
+    {
+      "logicalTxId": 334,
+      "arrivalFraction": 0.21559707328267122,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 71
+    },
+    {
+      "logicalTxId": 65,
+      "arrivalFraction": 0.2165370129202837,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 162
+    },
+    {
+      "logicalTxId": 202,
+      "arrivalFraction": 0.21673069029741984,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 813
+    },
+    {
+      "logicalTxId": 257,
+      "arrivalFraction": 0.2174029776057256,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 342
+    },
+    {
+      "logicalTxId": 128,
+      "arrivalFraction": 0.21852439382907413,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 666
+    },
+    {
+      "logicalTxId": 360,
+      "arrivalFraction": 0.21916172394450914,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 147
+    },
+    {
+      "logicalTxId": 465,
+      "arrivalFraction": 0.21989007873450414,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 848
+    },
+    {
+      "logicalTxId": 463,
+      "arrivalFraction": 0.2199408376775131,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 991
+    },
+    {
+      "logicalTxId": 165,
+      "arrivalFraction": 0.21994585331524336,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 787
+    },
+    {
+      "logicalTxId": 71,
+      "arrivalFraction": 0.22209887273805112,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 487
+    },
+    {
+      "logicalTxId": 307,
+      "arrivalFraction": 0.22440971082487116,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 54
+    },
+    {
+      "logicalTxId": 484,
+      "arrivalFraction": 0.2267719034354872,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 199
+    },
+    {
+      "logicalTxId": 418,
+      "arrivalFraction": 0.22890664472142852,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 135
+    },
+    {
+      "logicalTxId": 163,
+      "arrivalFraction": 0.22927985454842434,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 114
+    },
+    {
+      "logicalTxId": 349,
+      "arrivalFraction": 0.23225100220390688,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 167
+    },
+    {
+      "logicalTxId": 214,
+      "arrivalFraction": 0.23239716396890317,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 862
+    },
+    {
+      "logicalTxId": 317,
+      "arrivalFraction": 0.2326266199654216,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 505
+    },
+    {
+      "logicalTxId": 366,
+      "arrivalFraction": 0.23343447431310496,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 103
+    },
+    {
+      "logicalTxId": 11,
+      "arrivalFraction": 0.23347488020870358,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 21
+    },
+    {
+      "logicalTxId": 431,
+      "arrivalFraction": 0.23648381115541217,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 546
+    },
+    {
+      "logicalTxId": 191,
+      "arrivalFraction": 0.2375132802291897,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 83
+    },
+    {
+      "logicalTxId": 308,
+      "arrivalFraction": 0.23792623843804583,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 551
+    },
+    {
+      "logicalTxId": 336,
+      "arrivalFraction": 0.23947428049470695,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 120
+    },
+    {
+      "logicalTxId": 358,
+      "arrivalFraction": 0.2417113536425972,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 186
+    },
+    {
+      "logicalTxId": 101,
+      "arrivalFraction": 0.24219810147043142,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 128
+    },
+    {
+      "logicalTxId": 97,
+      "arrivalFraction": 0.24242452368366021,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 169
+    },
+    {
+      "logicalTxId": 488,
+      "arrivalFraction": 0.24326438200032746,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 979
+    },
+    {
+      "logicalTxId": 39,
+      "arrivalFraction": 0.2436702360805778,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 157
+    },
+    {
+      "logicalTxId": 292,
+      "arrivalFraction": 0.24491241736795047,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 76
+    },
+    {
+      "logicalTxId": 323,
+      "arrivalFraction": 0.24536172230295997,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 705
+    },
+    {
+      "logicalTxId": 216,
+      "arrivalFraction": 0.24708421784181542,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 67
+    },
+    {
+      "logicalTxId": 6,
+      "arrivalFraction": 0.24740811972637486,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 46
+    },
+    {
+      "logicalTxId": 171,
+      "arrivalFraction": 0.24768635653675194,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 342
+    },
+    {
+      "logicalTxId": 485,
+      "arrivalFraction": 0.24819753714669265,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 81
+    },
+    {
+      "logicalTxId": 348,
+      "arrivalFraction": 0.24911768617957614,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 537
+    },
+    {
+      "logicalTxId": 229,
+      "arrivalFraction": 0.2507236714015935,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 612
+    },
+    {
+      "logicalTxId": 174,
+      "arrivalFraction": 0.25516442931738165,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 808
+    },
+    {
+      "logicalTxId": 4,
+      "arrivalFraction": 0.2571016291688212,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 86
+    },
+    {
+      "logicalTxId": 350,
+      "arrivalFraction": 0.2606079017376601,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 22
+    },
+    {
+      "logicalTxId": 492,
+      "arrivalFraction": 0.2613651671087045,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 759
+    },
+    {
+      "logicalTxId": 368,
+      "arrivalFraction": 0.2632629762061527,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 855
+    },
+    {
+      "logicalTxId": 2,
+      "arrivalFraction": 0.26330554044182,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 79
+    },
+    {
+      "logicalTxId": 105,
+      "arrivalFraction": 0.26427652338917973,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 848
+    },
+    {
+      "logicalTxId": 28,
+      "arrivalFraction": 0.2653457748380916,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 916
+    },
+    {
+      "logicalTxId": 132,
+      "arrivalFraction": 0.26635098808105195,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 779
+    },
+    {
+      "logicalTxId": 144,
+      "arrivalFraction": 0.26659183089303956,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 911
+    },
+    {
+      "logicalTxId": 262,
+      "arrivalFraction": 0.26855835390142946,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 986
+    },
+    {
+      "logicalTxId": 139,
+      "arrivalFraction": 0.2687762065499799,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 195
+    },
+    {
+      "logicalTxId": 230,
+      "arrivalFraction": 0.26878093208072795,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 172
+    },
+    {
+      "logicalTxId": 421,
+      "arrivalFraction": 0.27142537317371496,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 969
+    },
+    {
+      "logicalTxId": 155,
+      "arrivalFraction": 0.2726212840272312,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 192
+    },
+    {
+      "logicalTxId": 246,
+      "arrivalFraction": 0.28056206720002186,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 183
+    },
+    {
+      "logicalTxId": 241,
+      "arrivalFraction": 0.28056317407690284,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 133
+    },
+    {
+      "logicalTxId": 46,
+      "arrivalFraction": 0.28446415884836035,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 204
+    },
+    {
+      "logicalTxId": 437,
+      "arrivalFraction": 0.28478614034576916,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 200
+    },
+    {
+      "logicalTxId": 253,
+      "arrivalFraction": 0.28643802486959663,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 59
+    },
+    {
+      "logicalTxId": 394,
+      "arrivalFraction": 0.28873051636734093,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 602
+    },
+    {
+      "logicalTxId": 335,
+      "arrivalFraction": 0.2934118456145859,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 86
+    },
+    {
+      "logicalTxId": 304,
+      "arrivalFraction": 0.2944746057451466,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 151
+    },
+    {
+      "logicalTxId": 239,
+      "arrivalFraction": 0.29597796015066835,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 93
+    },
+    {
+      "logicalTxId": 391,
+      "arrivalFraction": 0.298403781650964,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 143
+    },
+    {
+      "logicalTxId": 49,
+      "arrivalFraction": 0.2988140772085768,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 97
+    },
+    {
+      "logicalTxId": 443,
+      "arrivalFraction": 0.30065807076232326,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 60
+    },
+    {
+      "logicalTxId": 337,
+      "arrivalFraction": 0.30101601621230695,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 38
+    },
+    {
+      "logicalTxId": 164,
+      "arrivalFraction": 0.3027903920065522,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 474
+    },
+    {
+      "logicalTxId": 92,
+      "arrivalFraction": 0.3070191641403541,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 95
+    },
+    {
+      "logicalTxId": 33,
+      "arrivalFraction": 0.30739236279147897,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 97
+    },
+    {
+      "logicalTxId": 316,
+      "arrivalFraction": 0.3078247288314856,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 25
+    },
+    {
+      "logicalTxId": 417,
+      "arrivalFraction": 0.3112534767121575,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 114
+    },
+    {
+      "logicalTxId": 428,
+      "arrivalFraction": 0.31271286710418095,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 100
+    },
+    {
+      "logicalTxId": 278,
+      "arrivalFraction": 0.3131242113310138,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 658
+    },
+    {
+      "logicalTxId": 45,
+      "arrivalFraction": 0.31407250167249934,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 212
+    },
+    {
+      "logicalTxId": 207,
+      "arrivalFraction": 0.3160420617238079,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 178
+    },
+    {
+      "logicalTxId": 475,
+      "arrivalFraction": 0.3182047650387555,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 46
+    },
+    {
+      "logicalTxId": 125,
+      "arrivalFraction": 0.31825593562634286,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 754
+    },
+    {
+      "logicalTxId": 53,
+      "arrivalFraction": 0.32191067125826206,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 66
+    },
+    {
+      "logicalTxId": 469,
+      "arrivalFraction": 0.33052267630633214,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 50
+    },
+    {
+      "logicalTxId": 222,
+      "arrivalFraction": 0.3353339427479859,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 44,
+      "arrivalFraction": 0.33666053445698746,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 108
+    },
+    {
+      "logicalTxId": 486,
+      "arrivalFraction": 0.3375670056208661,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 58
+    },
+    {
+      "logicalTxId": 351,
+      "arrivalFraction": 0.33767955688543577,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 50
+    },
+    {
+      "logicalTxId": 233,
+      "arrivalFraction": 0.33944285506330696,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 27
+    },
+    {
+      "logicalTxId": 185,
+      "arrivalFraction": 0.34052954971839633,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 115
+    },
+    {
+      "logicalTxId": 470,
+      "arrivalFraction": 0.342485878469875,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 411,
+      "arrivalFraction": 0.3426309072809582,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 937
+    },
+    {
+      "logicalTxId": 460,
+      "arrivalFraction": 0.34396080984171556,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 498
+    },
+    {
+      "logicalTxId": 14,
+      "arrivalFraction": 0.34422417017093315,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 90
+    },
+    {
+      "logicalTxId": 419,
+      "arrivalFraction": 0.3500533163082351,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 166
+    },
+    {
+      "logicalTxId": 55,
+      "arrivalFraction": 0.35119512756466414,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 200
+    },
+    {
+      "logicalTxId": 15,
+      "arrivalFraction": 0.3517368322720163,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 370
+    },
+    {
+      "logicalTxId": 264,
+      "arrivalFraction": 0.3543731629423547,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 531
+    },
+    {
+      "logicalTxId": 130,
+      "arrivalFraction": 0.35650915685716006,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 940
+    },
+    {
+      "logicalTxId": 454,
+      "arrivalFraction": 0.3570419245930779,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 641
+    },
+    {
+      "logicalTxId": 436,
+      "arrivalFraction": 0.3576598389611205,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 32
+    },
+    {
+      "logicalTxId": 301,
+      "arrivalFraction": 0.3590195084540355,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 30
+    },
+    {
+      "logicalTxId": 138,
+      "arrivalFraction": 0.35948594739612744,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 591
+    },
+    {
+      "logicalTxId": 333,
+      "arrivalFraction": 0.36050784668001146,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 88
+    },
+    {
+      "logicalTxId": 367,
+      "arrivalFraction": 0.3640973901973082,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 56
+    },
+    {
+      "logicalTxId": 247,
+      "arrivalFraction": 0.3667575413051597,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 162,
+      "arrivalFraction": 0.37482943234483657,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 323
+    },
+    {
+      "logicalTxId": 434,
+      "arrivalFraction": 0.3790701985164268,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 84
+    },
+    {
+      "logicalTxId": 78,
+      "arrivalFraction": 0.3807845435857629,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 848
+    },
+    {
+      "logicalTxId": 77,
+      "arrivalFraction": 0.38129937637718336,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 105
+    },
+    {
+      "logicalTxId": 107,
+      "arrivalFraction": 0.3836573733795969,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 32
+    },
+    {
+      "logicalTxId": 310,
+      "arrivalFraction": 0.38499187248292555,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 132
+    },
+    {
+      "logicalTxId": 108,
+      "arrivalFraction": 0.387102865043192,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 42
+    },
+    {
+      "logicalTxId": 387,
+      "arrivalFraction": 0.3875182619202121,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 69
+    },
+    {
+      "logicalTxId": 373,
+      "arrivalFraction": 0.38924445155006315,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 56
+    },
+    {
+      "logicalTxId": 52,
+      "arrivalFraction": 0.38980237291176095,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 114
+    },
+    {
+      "logicalTxId": 43,
+      "arrivalFraction": 0.39168657398939744,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 68
+    },
+    {
+      "logicalTxId": 340,
+      "arrivalFraction": 0.3947407406705811,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 63
+    },
+    {
+      "logicalTxId": 365,
+      "arrivalFraction": 0.395263685281634,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 20
+    },
+    {
+      "logicalTxId": 22,
+      "arrivalFraction": 0.39938352853002357,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 162
+    },
+    {
+      "logicalTxId": 42,
+      "arrivalFraction": 0.4003170583400103,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 85
+    },
+    {
+      "logicalTxId": 399,
+      "arrivalFraction": 0.407630595292552,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 99
+    },
+    {
+      "logicalTxId": 189,
+      "arrivalFraction": 0.40870400509676336,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 145,
+      "arrivalFraction": 0.4139613899532346,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 167
+    },
+    {
+      "logicalTxId": 66,
+      "arrivalFraction": 0.41428913121511146,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 579
+    },
+    {
+      "logicalTxId": 283,
+      "arrivalFraction": 0.4205977860098684,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 414
+    },
+    {
+      "logicalTxId": 175,
+      "arrivalFraction": 0.42165436774646337,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 601
+    },
+    {
+      "logicalTxId": 169,
+      "arrivalFraction": 0.4264871156089819,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 260
+    },
+    {
+      "logicalTxId": 38,
+      "arrivalFraction": 0.42829133796346497,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 112
+    },
+    {
+      "logicalTxId": 491,
+      "arrivalFraction": 0.4283640714626425,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 826
+    },
+    {
+      "logicalTxId": 96,
+      "arrivalFraction": 0.4284959304411858,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 725
+    },
+    {
+      "logicalTxId": 245,
+      "arrivalFraction": 0.4326033409988539,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 546
+    },
+    {
+      "logicalTxId": 119,
+      "arrivalFraction": 0.43311218771442045,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 71
+    },
+    {
+      "logicalTxId": 120,
+      "arrivalFraction": 0.4403374678830965,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 959
+    },
+    {
+      "logicalTxId": 242,
+      "arrivalFraction": 0.4406083989335302,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 34,
+      "arrivalFraction": 0.4465738539086411,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 656
+    },
+    {
+      "logicalTxId": 37,
+      "arrivalFraction": 0.44689332782001545,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 134
+    },
+    {
+      "logicalTxId": 124,
+      "arrivalFraction": 0.4469654899527929,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 31
+    },
+    {
+      "logicalTxId": 318,
+      "arrivalFraction": 0.44846604806228174,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 150
+    },
+    {
+      "logicalTxId": 67,
+      "arrivalFraction": 0.4518734626023783,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 938
+    },
+    {
+      "logicalTxId": 311,
+      "arrivalFraction": 0.4535292242220875,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 142
+    },
+    {
+      "logicalTxId": 17,
+      "arrivalFraction": 0.453818603841419,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 79
+    },
+    {
+      "logicalTxId": 397,
+      "arrivalFraction": 0.45622992697752074,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 303
+    },
+    {
+      "logicalTxId": 388,
+      "arrivalFraction": 0.4564597135935535,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 334
+    },
+    {
+      "logicalTxId": 439,
+      "arrivalFraction": 0.45655726870201274,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 84
+    },
+    {
+      "logicalTxId": 75,
+      "arrivalFraction": 0.4595548365819779,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 965
+    },
+    {
+      "logicalTxId": 127,
+      "arrivalFraction": 0.46168690543778884,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 648
+    },
+    {
+      "logicalTxId": 347,
+      "arrivalFraction": 0.4628971423608224,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 624
+    },
+    {
+      "logicalTxId": 294,
+      "arrivalFraction": 0.46451224523085377,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 36
+    },
+    {
+      "logicalTxId": 10,
+      "arrivalFraction": 0.46459641630258075,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 117
+    },
+    {
+      "logicalTxId": 328,
+      "arrivalFraction": 0.4648000346168876,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 588
+    },
+    {
+      "logicalTxId": 29,
+      "arrivalFraction": 0.4663795334905195,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 189
+    },
+    {
+      "logicalTxId": 30,
+      "arrivalFraction": 0.4673039344766214,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 327
+    },
+    {
+      "logicalTxId": 256,
+      "arrivalFraction": 0.4722125716248644,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 173
+    },
+    {
+      "logicalTxId": 331,
+      "arrivalFraction": 0.4723108089271102,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 54
+    },
+    {
+      "logicalTxId": 372,
+      "arrivalFraction": 0.4745028763772015,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 232
+    },
+    {
+      "logicalTxId": 477,
+      "arrivalFraction": 0.47461968425160245,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 563
+    },
+    {
+      "logicalTxId": 446,
+      "arrivalFraction": 0.4749094419878995,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 948
+    },
+    {
+      "logicalTxId": 182,
+      "arrivalFraction": 0.47960988849365144,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 746
+    },
+    {
+      "logicalTxId": 85,
+      "arrivalFraction": 0.4807846769511557,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 411
+    },
+    {
+      "logicalTxId": 51,
+      "arrivalFraction": 0.48928220336258615,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 94
+    },
+    {
+      "logicalTxId": 455,
+      "arrivalFraction": 0.4908408969555431,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 657
+    },
+    {
+      "logicalTxId": 293,
+      "arrivalFraction": 0.4912594947882551,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 189
+    },
+    {
+      "logicalTxId": 68,
+      "arrivalFraction": 0.49267924716014344,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 62
+    },
+    {
+      "logicalTxId": 149,
+      "arrivalFraction": 0.4946834822135824,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 321,
+      "arrivalFraction": 0.5029685446088841,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 192
+    },
+    {
+      "logicalTxId": 254,
+      "arrivalFraction": 0.503797978631964,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 129
+    },
+    {
+      "logicalTxId": 276,
+      "arrivalFraction": 0.5054471348463065,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 47
+    },
+    {
+      "logicalTxId": 117,
+      "arrivalFraction": 0.5055237836255914,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 158
+    },
+    {
+      "logicalTxId": 329,
+      "arrivalFraction": 0.5058951359297104,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 559
+    },
+    {
+      "logicalTxId": 26,
+      "arrivalFraction": 0.5067246477182252,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 112
+    },
+    {
+      "logicalTxId": 403,
+      "arrivalFraction": 0.5186682050290221,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 114
+    },
+    {
+      "logicalTxId": 269,
+      "arrivalFraction": 0.518751008453547,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 352
+    },
+    {
+      "logicalTxId": 151,
+      "arrivalFraction": 0.5196816311401143,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 83
+    },
+    {
+      "logicalTxId": 396,
+      "arrivalFraction": 0.5220431904513791,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 281
+    },
+    {
+      "logicalTxId": 179,
+      "arrivalFraction": 0.5237524965999205,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 955
+    },
+    {
+      "logicalTxId": 384,
+      "arrivalFraction": 0.524939566873889,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 926
+    },
+    {
+      "logicalTxId": 106,
+      "arrivalFraction": 0.5255552982218147,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 84
+    },
+    {
+      "logicalTxId": 218,
+      "arrivalFraction": 0.5273829438047325,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 437
+    },
+    {
+      "logicalTxId": 166,
+      "arrivalFraction": 0.5274399961600452,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 317
+    },
+    {
+      "logicalTxId": 458,
+      "arrivalFraction": 0.5301341377479342,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 629
+    },
+    {
+      "logicalTxId": 313,
+      "arrivalFraction": 0.530295774834506,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 110
+    },
+    {
+      "logicalTxId": 103,
+      "arrivalFraction": 0.53432430935495,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 109
+    },
+    {
+      "logicalTxId": 236,
+      "arrivalFraction": 0.5351550607338129,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 64
+    },
+    {
+      "logicalTxId": 76,
+      "arrivalFraction": 0.5356126921583085,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 442,
+      "arrivalFraction": 0.5368337403394596,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 540
+    },
+    {
+      "logicalTxId": 405,
+      "arrivalFraction": 0.5380453151073729,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 425
+    },
+    {
+      "logicalTxId": 9,
+      "arrivalFraction": 0.5390094011454,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 89
+    },
+    {
+      "logicalTxId": 63,
+      "arrivalFraction": 0.5428794380676741,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 60
+    },
+    {
+      "logicalTxId": 86,
+      "arrivalFraction": 0.5443960703391545,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 588
+    },
+    {
+      "logicalTxId": 402,
+      "arrivalFraction": 0.5545169874602156,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 174
+    },
+    {
+      "logicalTxId": 32,
+      "arrivalFraction": 0.5574954939610283,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 536
+    },
+    {
+      "logicalTxId": 300,
+      "arrivalFraction": 0.5594603014732341,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 32
+    },
+    {
+      "logicalTxId": 479,
+      "arrivalFraction": 0.5632211999625165,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 81
+    },
+    {
+      "logicalTxId": 480,
+      "arrivalFraction": 0.5643573841679445,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 74
+    },
+    {
+      "logicalTxId": 425,
+      "arrivalFraction": 0.5657624337503336,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 411
+    },
+    {
+      "logicalTxId": 408,
+      "arrivalFraction": 0.5660180929731746,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 85
+    },
+    {
+      "logicalTxId": 386,
+      "arrivalFraction": 0.566919262117631,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 168
+    },
+    {
+      "logicalTxId": 410,
+      "arrivalFraction": 0.5669550221105618,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 108
+    },
+    {
+      "logicalTxId": 482,
+      "arrivalFraction": 0.5675897687371725,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 96
+    },
+    {
+      "logicalTxId": 13,
+      "arrivalFraction": 0.570819851076994,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 627
+    },
+    {
+      "logicalTxId": 115,
+      "arrivalFraction": 0.5853276342016902,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 279
+    },
+    {
+      "logicalTxId": 381,
+      "arrivalFraction": 0.5884747072946976,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 129
+    },
+    {
+      "logicalTxId": 198,
+      "arrivalFraction": 0.5946500656145159,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 111
+    },
+    {
+      "logicalTxId": 364,
+      "arrivalFraction": 0.6004800266590715,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 65
+    },
+    {
+      "logicalTxId": 168,
+      "arrivalFraction": 0.6015613522395131,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 173
+    },
+    {
+      "logicalTxId": 102,
+      "arrivalFraction": 0.6040560781062172,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 68
+    },
+    {
+      "logicalTxId": 70,
+      "arrivalFraction": 0.6062559779791683,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 108
+    },
+    {
+      "logicalTxId": 392,
+      "arrivalFraction": 0.6095425785608055,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 710
+    },
+    {
+      "logicalTxId": 284,
+      "arrivalFraction": 0.6103507467641968,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 37
+    },
+    {
+      "logicalTxId": 231,
+      "arrivalFraction": 0.6143142507544851,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 997
+    },
+    {
+      "logicalTxId": 457,
+      "arrivalFraction": 0.6185719120489171,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 190
+    },
+    {
+      "logicalTxId": 330,
+      "arrivalFraction": 0.6200377006270342,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 925
+    },
+    {
+      "logicalTxId": 289,
+      "arrivalFraction": 0.620775481798477,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 177
+    },
+    {
+      "logicalTxId": 219,
+      "arrivalFraction": 0.6208160055063814,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 83
+    },
+    {
+      "logicalTxId": 87,
+      "arrivalFraction": 0.6209989666203027,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 82
+    },
+    {
+      "logicalTxId": 424,
+      "arrivalFraction": 0.6227699570569861,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 742
+    },
+    {
+      "logicalTxId": 98,
+      "arrivalFraction": 0.6247095466821544,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 170
+    },
+    {
+      "logicalTxId": 93,
+      "arrivalFraction": 0.6283645109537659,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 746
+    },
+    {
+      "logicalTxId": 167,
+      "arrivalFraction": 0.629286018786287,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 185
+    },
+    {
+      "logicalTxId": 196,
+      "arrivalFraction": 0.6296439539917222,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 160
+    },
+    {
+      "logicalTxId": 277,
+      "arrivalFraction": 0.6296869140394842,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 73,
+      "arrivalFraction": 0.6302537327914068,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 160
+    },
+    {
+      "logicalTxId": 355,
+      "arrivalFraction": 0.6343236659973149,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 64
+    },
+    {
+      "logicalTxId": 25,
+      "arrivalFraction": 0.6374356119310814,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 87
+    },
+    {
+      "logicalTxId": 271,
+      "arrivalFraction": 0.6415989898532619,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 120
+    },
+    {
+      "logicalTxId": 72,
+      "arrivalFraction": 0.6494025747751841,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 66
+    },
+    {
+      "logicalTxId": 248,
+      "arrivalFraction": 0.6505993112461635,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 495
+    },
+    {
+      "logicalTxId": 400,
+      "arrivalFraction": 0.6560904296637423,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 536
+    },
+    {
+      "logicalTxId": 260,
+      "arrivalFraction": 0.6573112738852495,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 171
+    },
+    {
+      "logicalTxId": 100,
+      "arrivalFraction": 0.6581324629095685,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 107
+    },
+    {
+      "logicalTxId": 490,
+      "arrivalFraction": 0.6583620972543602,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 52
+    },
+    {
+      "logicalTxId": 215,
+      "arrivalFraction": 0.6591384789525889,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 21
+    },
+    {
+      "logicalTxId": 456,
+      "arrivalFraction": 0.661020819713381,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 691
+    },
+    {
+      "logicalTxId": 47,
+      "arrivalFraction": 0.6618381730856729,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 787
+    },
+    {
+      "logicalTxId": 390,
+      "arrivalFraction": 0.6645936138598189,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 607
+    },
+    {
+      "logicalTxId": 114,
+      "arrivalFraction": 0.6647358202978371,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 110
+    },
+    {
+      "logicalTxId": 297,
+      "arrivalFraction": 0.6696864484527022,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 98
+    },
+    {
+      "logicalTxId": 459,
+      "arrivalFraction": 0.6715106579209777,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 47
+    },
+    {
+      "logicalTxId": 60,
+      "arrivalFraction": 0.6745934688249542,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 131
+    },
+    {
+      "logicalTxId": 327,
+      "arrivalFraction": 0.6788247229334198,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 116,
+      "arrivalFraction": 0.679618568792584,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 123
+    },
+    {
+      "logicalTxId": 61,
+      "arrivalFraction": 0.6800140777416659,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 976
+    },
+    {
+      "logicalTxId": 135,
+      "arrivalFraction": 0.6802398661898821,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 628
+    },
+    {
+      "logicalTxId": 109,
+      "arrivalFraction": 0.6839530567489127,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 24
+    },
+    {
+      "logicalTxId": 199,
+      "arrivalFraction": 0.6851337069507071,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 61
+    },
+    {
+      "logicalTxId": 217,
+      "arrivalFraction": 0.687076843517904,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 501
+    },
+    {
+      "logicalTxId": 126,
+      "arrivalFraction": 0.6918979414663259,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 345
+    },
+    {
+      "logicalTxId": 461,
+      "arrivalFraction": 0.6945055650495976,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 465
+    },
+    {
+      "logicalTxId": 478,
+      "arrivalFraction": 0.6950798204122854,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 108
+    },
+    {
+      "logicalTxId": 110,
+      "arrivalFraction": 0.7010031241932912,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 104
+    },
+    {
+      "logicalTxId": 472,
+      "arrivalFraction": 0.7013260798541141,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 26
+    },
+    {
+      "logicalTxId": 20,
+      "arrivalFraction": 0.7015640351004564,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 64
+    },
+    {
+      "logicalTxId": 188,
+      "arrivalFraction": 0.7063033233455414,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 178
+    },
+    {
+      "logicalTxId": 325,
+      "arrivalFraction": 0.7094205615198431,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 170
+    },
+    {
+      "logicalTxId": 170,
+      "arrivalFraction": 0.709823336647659,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 85
+    },
+    {
+      "logicalTxId": 221,
+      "arrivalFraction": 0.710140419853982,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 195
+    },
+    {
+      "logicalTxId": 237,
+      "arrivalFraction": 0.7172802744594219,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 298,
+      "arrivalFraction": 0.7184746551499466,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 427,
+      "arrivalFraction": 0.7186404287057374,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 26
+    },
+    {
+      "logicalTxId": 213,
+      "arrivalFraction": 0.7222845002285061,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 63
+    },
+    {
+      "logicalTxId": 414,
+      "arrivalFraction": 0.7254702003909929,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 538
+    },
+    {
+      "logicalTxId": 398,
+      "arrivalFraction": 0.7257342601434646,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 182
+    },
+    {
+      "logicalTxId": 50,
+      "arrivalFraction": 0.7257445889764881,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 522
+    },
+    {
+      "logicalTxId": 177,
+      "arrivalFraction": 0.729054412086545,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 144
+    },
+    {
+      "logicalTxId": 54,
+      "arrivalFraction": 0.7290658268416913,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 113,
+      "arrivalFraction": 0.7303080295494833,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 129
+    },
+    {
+      "logicalTxId": 140,
+      "arrivalFraction": 0.7315046156118666,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 121
+    },
+    {
+      "logicalTxId": 80,
+      "arrivalFraction": 0.732983920940183,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 142
+    },
+    {
+      "logicalTxId": 476,
+      "arrivalFraction": 0.7342525736747799,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 617
+    },
+    {
+      "logicalTxId": 204,
+      "arrivalFraction": 0.7376918557451031,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 151
+    },
+    {
+      "logicalTxId": 344,
+      "arrivalFraction": 0.7387154276843326,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 415
+    },
+    {
+      "logicalTxId": 181,
+      "arrivalFraction": 0.7437030856904603,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 102
+    },
+    {
+      "logicalTxId": 309,
+      "arrivalFraction": 0.7459374589342042,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 489
+    },
+    {
+      "logicalTxId": 383,
+      "arrivalFraction": 0.7469746808027613,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 199
+    },
+    {
+      "logicalTxId": 497,
+      "arrivalFraction": 0.7471575986101828,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 162
+    },
+    {
+      "logicalTxId": 211,
+      "arrivalFraction": 0.7472799539075047,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 95
+    },
+    {
+      "logicalTxId": 420,
+      "arrivalFraction": 0.7525529696164215,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 61
+    },
+    {
+      "logicalTxId": 449,
+      "arrivalFraction": 0.752889216181719,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 845
+    },
+    {
+      "logicalTxId": 69,
+      "arrivalFraction": 0.7533260711965394,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 66
+    },
+    {
+      "logicalTxId": 426,
+      "arrivalFraction": 0.7537488068954542,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 192
+    },
+    {
+      "logicalTxId": 435,
+      "arrivalFraction": 0.7639822897165849,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 133
+    },
+    {
+      "logicalTxId": 380,
+      "arrivalFraction": 0.7665505262711556,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 172
+    },
+    {
+      "logicalTxId": 112,
+      "arrivalFraction": 0.7683695864569112,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 296
+    },
+    {
+      "logicalTxId": 136,
+      "arrivalFraction": 0.772134774152315,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 143
+    },
+    {
+      "logicalTxId": 205,
+      "arrivalFraction": 0.7744984051906489,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 888
+    },
+    {
+      "logicalTxId": 118,
+      "arrivalFraction": 0.7769308609673109,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 442
+    },
+    {
+      "logicalTxId": 496,
+      "arrivalFraction": 0.7783107187396947,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 28
+    },
+    {
+      "logicalTxId": 250,
+      "arrivalFraction": 0.7798869356325706,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 370
+    },
+    {
+      "logicalTxId": 193,
+      "arrivalFraction": 0.7804132092561695,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 146
+    },
+    {
+      "logicalTxId": 489,
+      "arrivalFraction": 0.7829247091737805,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 208
+    },
+    {
+      "logicalTxId": 416,
+      "arrivalFraction": 0.7840544774979861,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 792
+    },
+    {
+      "logicalTxId": 450,
+      "arrivalFraction": 0.7848972517856371,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 669
+    },
+    {
+      "logicalTxId": 379,
+      "arrivalFraction": 0.7924809840437779,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 98
+    },
+    {
+      "logicalTxId": 467,
+      "arrivalFraction": 0.7927435718409191,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 878
+    },
+    {
+      "logicalTxId": 31,
+      "arrivalFraction": 0.794184894109317,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 745
+    },
+    {
+      "logicalTxId": 57,
+      "arrivalFraction": 0.7944447638415217,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 126
+    },
+    {
+      "logicalTxId": 235,
+      "arrivalFraction": 0.7952642629810276,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 79
+    },
+    {
+      "logicalTxId": 440,
+      "arrivalFraction": 0.798629802929824,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 473
+    },
+    {
+      "logicalTxId": 74,
+      "arrivalFraction": 0.8018809606338674,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 57
+    },
+    {
+      "logicalTxId": 88,
+      "arrivalFraction": 0.8057339827583488,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 439
+    },
+    {
+      "logicalTxId": 296,
+      "arrivalFraction": 0.8068256553326041,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 188
+    },
+    {
+      "logicalTxId": 133,
+      "arrivalFraction": 0.8076901857812797,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 375
+    },
+    {
+      "logicalTxId": 259,
+      "arrivalFraction": 0.8079325643441944,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 320
+    },
+    {
+      "logicalTxId": 99,
+      "arrivalFraction": 0.8111661074787062,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 82
+    },
+    {
+      "logicalTxId": 261,
+      "arrivalFraction": 0.8125603825902198,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 430
+    },
+    {
+      "logicalTxId": 487,
+      "arrivalFraction": 0.8136276638262232,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 958
+    },
+    {
+      "logicalTxId": 375,
+      "arrivalFraction": 0.8160281109772884,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 865
+    },
+    {
+      "logicalTxId": 137,
+      "arrivalFraction": 0.8162686436588584,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 433,
+      "arrivalFraction": 0.8179730296302336,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 251
+    },
+    {
+      "logicalTxId": 41,
+      "arrivalFraction": 0.8215941393949037,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 134
+    },
+    {
+      "logicalTxId": 154,
+      "arrivalFraction": 0.8221067421344171,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 77
+    },
+    {
+      "logicalTxId": 121,
+      "arrivalFraction": 0.8280256989673019,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 522
+    },
+    {
+      "logicalTxId": 415,
+      "arrivalFraction": 0.8312053911678543,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 89
+    },
+    {
+      "logicalTxId": 200,
+      "arrivalFraction": 0.8362401107663662,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 539
+    },
+    {
+      "logicalTxId": 244,
+      "arrivalFraction": 0.8389026204486402,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 143
+    },
+    {
+      "logicalTxId": 142,
+      "arrivalFraction": 0.8395164253558185,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 320
+    },
+    {
+      "logicalTxId": 299,
+      "arrivalFraction": 0.840432724301175,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 26
+    },
+    {
+      "logicalTxId": 494,
+      "arrivalFraction": 0.8444073832076112,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 851
+    },
+    {
+      "logicalTxId": 8,
+      "arrivalFraction": 0.8444539190684016,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 87
+    },
+    {
+      "logicalTxId": 184,
+      "arrivalFraction": 0.8463221935986748,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    },
+    {
+      "logicalTxId": 210,
+      "arrivalFraction": 0.8467044339950238,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 844
+    },
+    {
+      "logicalTxId": 401,
+      "arrivalFraction": 0.8483328096087396,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 653
+    },
+    {
+      "logicalTxId": 94,
+      "arrivalFraction": 0.8505471906164169,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 58
+    },
+    {
+      "logicalTxId": 266,
+      "arrivalFraction": 0.8511538019880223,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 76
+    },
+    {
+      "logicalTxId": 280,
+      "arrivalFraction": 0.8543505695223348,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 91
+    },
+    {
+      "logicalTxId": 345,
+      "arrivalFraction": 0.8556365965452386,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 685
+    },
+    {
+      "logicalTxId": 147,
+      "arrivalFraction": 0.8571169971089037,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 207
+    },
+    {
+      "logicalTxId": 195,
+      "arrivalFraction": 0.8580262175370252,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 471
+    },
+    {
+      "logicalTxId": 385,
+      "arrivalFraction": 0.8674625804344775,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 114
+    },
+    {
+      "logicalTxId": 56,
+      "arrivalFraction": 0.8702869572399994,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 966
+    },
+    {
+      "logicalTxId": 187,
+      "arrivalFraction": 0.8710714880107636,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 59
+    },
+    {
+      "logicalTxId": 228,
+      "arrivalFraction": 0.8711279410599991,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 26
+    },
+    {
+      "logicalTxId": 111,
+      "arrivalFraction": 0.8713958173723853,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 512
+    },
+    {
+      "logicalTxId": 160,
+      "arrivalFraction": 0.8714085215436373,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 129
+    },
+    {
+      "logicalTxId": 453,
+      "arrivalFraction": 0.8743782740779019,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 710
+    },
+    {
+      "logicalTxId": 468,
+      "arrivalFraction": 0.8745522721433567,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 856
+    },
+    {
+      "logicalTxId": 82,
+      "arrivalFraction": 0.8792965215438013,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 183
+    },
+    {
+      "logicalTxId": 499,
+      "arrivalFraction": 0.8823216765954361,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 45
+    },
+    {
+      "logicalTxId": 413,
+      "arrivalFraction": 0.8830304046934754,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 56
+    },
+    {
+      "logicalTxId": 303,
+      "arrivalFraction": 0.8833353574232528,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 58
+    },
+    {
+      "logicalTxId": 131,
+      "arrivalFraction": 0.8856643376738432,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 99
+    },
+    {
+      "logicalTxId": 84,
+      "arrivalFraction": 0.8867153561550336,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 22
+    },
+    {
+      "logicalTxId": 206,
+      "arrivalFraction": 0.8913802028553376,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 166
+    },
+    {
+      "logicalTxId": 393,
+      "arrivalFraction": 0.89333096416046,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 133
+    },
+    {
+      "logicalTxId": 279,
+      "arrivalFraction": 0.8933439500567912,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 163
+    },
+    {
+      "logicalTxId": 157,
+      "arrivalFraction": 0.8959839124195128,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 777
+    },
+    {
+      "logicalTxId": 473,
+      "arrivalFraction": 0.8977616051191106,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 963
+    },
+    {
+      "logicalTxId": 466,
+      "arrivalFraction": 0.899974086228734,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 123
+    },
+    {
+      "logicalTxId": 5,
+      "arrivalFraction": 0.9005445366730397,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 87
+    },
+    {
+      "logicalTxId": 464,
+      "arrivalFraction": 0.902514633631813,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 876
+    },
+    {
+      "logicalTxId": 201,
+      "arrivalFraction": 0.9043100885155705,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 445
+    },
+    {
+      "logicalTxId": 150,
+      "arrivalFraction": 0.9075834703702326,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 796
+    },
+    {
+      "logicalTxId": 224,
+      "arrivalFraction": 0.9098403601998839,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 316
+    },
+    {
+      "logicalTxId": 342,
+      "arrivalFraction": 0.9134631500704802,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 782
+    },
+    {
+      "logicalTxId": 79,
+      "arrivalFraction": 0.9145923260735277,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 61
+    },
+    {
+      "logicalTxId": 448,
+      "arrivalFraction": 0.9169138543465304,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 336
+    },
+    {
+      "logicalTxId": 153,
+      "arrivalFraction": 0.9185981195593236,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 569
+    },
+    {
+      "logicalTxId": 315,
+      "arrivalFraction": 0.9240047125369354,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 268
+    },
+    {
+      "logicalTxId": 238,
+      "arrivalFraction": 0.9266654950814932,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 121
+    },
+    {
+      "logicalTxId": 357,
+      "arrivalFraction": 0.9283687741759874,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 73
+    },
+    {
+      "logicalTxId": 173,
+      "arrivalFraction": 0.9289176300437354,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 179
+    },
+    {
+      "logicalTxId": 287,
+      "arrivalFraction": 0.9308612844262842,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 120
+    },
+    {
+      "logicalTxId": 104,
+      "arrivalFraction": 0.9323512804064445,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 27
+    },
+    {
+      "logicalTxId": 268,
+      "arrivalFraction": 0.9330152980359414,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 72
+    },
+    {
+      "logicalTxId": 40,
+      "arrivalFraction": 0.9355636233795095,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 58
+    },
+    {
+      "logicalTxId": 220,
+      "arrivalFraction": 0.9410116210961823,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 989
+    },
+    {
+      "logicalTxId": 361,
+      "arrivalFraction": 0.9473691689291682,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 185
+    },
+    {
+      "logicalTxId": 481,
+      "arrivalFraction": 0.9473779671335387,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 178
+    },
+    {
+      "logicalTxId": 212,
+      "arrivalFraction": 0.9504056428097241,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 142
+    },
+    {
+      "logicalTxId": 346,
+      "arrivalFraction": 0.9546847235920697,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 52
+    },
+    {
+      "logicalTxId": 438,
+      "arrivalFraction": 0.9618699289503228,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 83,
+      "arrivalFraction": 0.9628994697359385,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 122
+    },
+    {
+      "logicalTxId": 225,
+      "arrivalFraction": 0.9648130340173962,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 36
+    },
+    {
+      "logicalTxId": 378,
+      "arrivalFraction": 0.9660337720681297,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 45
+    },
+    {
+      "logicalTxId": 183,
+      "arrivalFraction": 0.9689548751050187,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 143
+    },
+    {
+      "logicalTxId": 90,
+      "arrivalFraction": 0.9689655829863302,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 99
+    },
+    {
+      "logicalTxId": 158,
+      "arrivalFraction": 0.9729431387716375,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 109
+    },
+    {
+      "logicalTxId": 227,
+      "arrivalFraction": 0.975203642598543,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 166
+    },
+    {
+      "logicalTxId": 3,
+      "arrivalFraction": 0.9758738809971826,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 535
+    },
+    {
+      "logicalTxId": 156,
+      "arrivalFraction": 0.9777516540864032,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 97
+    },
+    {
+      "logicalTxId": 332,
+      "arrivalFraction": 0.982989208756936,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 61
+    },
+    {
+      "logicalTxId": 27,
+      "arrivalFraction": 0.9835990117710075,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 166
+    },
+    {
+      "logicalTxId": 59,
+      "arrivalFraction": 0.9846697351752498,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 144
+    },
+    {
+      "logicalTxId": 376,
+      "arrivalFraction": 0.9863593252248684,
+      "workloadType": "simple",
+      "priority": "standard",
+      "delayable": true,
+      "deadlineFraction": 0.03,
+      "parameter": 999
+    },
+    {
+      "logicalTxId": 363,
+      "arrivalFraction": 0.987291051994349,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 163
+    },
+    {
+      "logicalTxId": 91,
+      "arrivalFraction": 0.9907060684549679,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 380
+    },
+    {
+      "logicalTxId": 272,
+      "arrivalFraction": 0.9929314902917775,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 97
+    },
+    {
+      "logicalTxId": 12,
+      "arrivalFraction": 0.993509575718557,
+      "workloadType": "simple",
+      "priority": "background",
+      "delayable": true,
+      "deadlineFraction": 0.08,
+      "parameter": 788
+    },
+    {
+      "logicalTxId": 389,
+      "arrivalFraction": 0.9948405879501632,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 170
+    },
+    {
+      "logicalTxId": 21,
+      "arrivalFraction": 0.9954298781188483,
+      "workloadType": "heavy",
+      "priority": "critical",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 75
+    },
+    {
+      "logicalTxId": 395,
+      "arrivalFraction": 0.9982324806025554,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 128
+    },
+    {
+      "logicalTxId": 209,
+      "arrivalFraction": 0.9984130915239575,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 145
+    },
+    {
+      "logicalTxId": 444,
+      "arrivalFraction": 0.9989495221515647,
+      "workloadType": "medium",
+      "priority": "urgent",
+      "delayable": false,
+      "deadlineFraction": 0,
+      "parameter": 51
+    }
+  ]
+}
